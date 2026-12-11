@@ -1,1 +1,2 @@
-# suraksha
+# SURAKSHA
+Upload index.html and logo.webp to the root of a GitHub repository. Settings > Pages > Deploy from a branch > main > / (root). Open the published URL. Alternatively open index.html locally. GPS needs HTTPS or localhost and permission. This static MVP uses local URL heuristics, not live threat intelligence. No sensitive document upload, authentication, live AI, reverse geocoding, background notifications or official document verification is implemented. Reminders are stored locally and displayed on demand. Official links and emergency numbers should be checked before public deployment. Team photos were not supplied. Voice depends on browser support.
